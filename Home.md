@@ -7,6 +7,6 @@ A Python library implementing the Data Access Protocol (DAP, aka OPeNDAP or DODS
 * Mailing list: https://groups.google.com/forum/#!forum/pydap
 
 ## Wiki pages
-* [[Deployments|Deployments]]
 * [[Meetings|Meetings]]
+* [[Deployments|Deployments]]
 * [[Technical Infrastructure|Technical-Infrastructure]]
